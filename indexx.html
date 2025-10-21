@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim</title>
+
+    <style>
+        * {
+            margin: 0px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+            /*background-color:#3374a8;*/
+            background-image: linear-gradient(to right, blue, #333);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        main {
+            background-color:#ffffff;
+            color: #000000;
+            margin: 20px 0px;
+            width: 88%;
+            max-width: 880px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+        }
+
+        .perfil {
+            width: 150px;
+            height: 150px;
+            border-radius: 100%;
+        }
+
+        .tecnologias #lista {
+            margin-top: 10px;
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #html {
+            background-color: orange;
+            color: white;
+            font-weight: bold;
+        }
+
+        #CSS {
+            background-color: blue;
+            color: white;
+            font-weight: bold;
+        }
+
+        #JavaScript {
+            background-color: yellow;
+            color: black;
+            font-weight: bold;
+        }
+
+        #Python {
+            background-color: green;
+            color: white;
+            font-weight: bold;
+        }
+
+        #Java {
+            background-color: red;
+            color: white;
+            font-weight: bold;
+        }
+
+        .formacoes #formacoes {
+            margin-top: 10px;
+            list-style-position: inside;
+            text-align: left;
+            background-color: black;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Um Pouco sobre Mim</h1>
+    </header>
+        
+    <main>
+    
+        <h1>Olá, meu nome é <spam>Mateus!</span></h1>
+
+        <img class="perfil" src="perfil.jpeg">
+
+        <h2>Tenho 20 anos, moro em Caridade do Piauí e sou professor do curso técnico de Análise e Desenvolvimento de Sistemas. Aseguir, mostrarei as tencnologias que utilizo e minhas formações.</h2>
+        
+        <section class="tecnologias">
+            <h3>Tecnologias que utilizo:</h3>
+    
+            <ul id="lista">
+                <li id="html">HTML</li>
+                <li id="CSS">CSS</li>
+                <li id="JavaScript">JavaScript</li>
+                <li id="Python">Python</li>
+                <li id="Java">Java</li>
+            </ul>
+        </section>
+    
+        <section class="formacoes">
+            <h3>Minhas formações:</h3>
+
+            <ol id="formacoes">
+                <li id="EM">Ensino Médio Completo</li>
+                <li id="Graduação">Cursando Análise e Desenvolvimento de Sistemas</li>
+            </ol>
+        </section>
+
+    </main>
+
+
+    <footer>
+        Todos os Dreitos Reservados - Mateus Leal
+    </footer>
+
+</body>
+</html>
